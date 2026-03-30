@@ -1,0 +1,28 @@
+{
+  "name": "school-records",
+  "version": "1.0.0",
+  "description": "made a first project",
+  "keywords": [
+    "nothing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "non"
+  },
+  "license": "ISC",
+  "author": "prashant parmar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "non"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3",
+    "nodemon": "^3.1.14",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  }
+}
